@@ -1,0 +1,8 @@
+LangChain Agent Starter — Intro
+
+This tiny project demonstrates a conceptual AI agent that:
+- uses tools (calculator, country lookup)
+- reads local files
+- does retrieval over a couple of docs via embeddings + FAISS
+- keeps short-term conversational memory
+- can outline a quick plan before acting
